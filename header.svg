@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="840" height="168" rx="14" fill="url(#bg)"/>
+  <rect width="840" height="168" rx="14" fill="url(#grid)"/>
+  <rect width="840" height="168" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="838.5" height="166.5" rx="13.25" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Subtle accent bar -->
+  <rect x="34" y="32" width="3" height="104" rx="1.5" fill="#3B82F6"/>
+
+  <!-- Eyebrow -->
+  <circle cx="58" cy="40" r="3.5" fill="#38BDF8"/>
+  <text x="70" y="44" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">SERVER &amp; PLATFORM DEVELOPER · POSCO DX</text>
+
+  <!-- Main Name -->
+  <text x="52" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Jaeuk Choi</text>
+  <text x="234" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500">최재욱</text>
+
+  <!-- Tagline -->
+  <text x="52" y="122" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Java / Spring · Settlement · Accounting &amp; Tax · Integrated MCP/API · AX Platform</text>
+
+  <!-- Right CTA Pill -->
+  <rect x="596" y="58" width="208" height="52" rx="10" fill="url(#cta)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="618" y="81" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Portfolio &amp; Projects ↗</text>
+  <text x="618" y="99" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">jaeuk2274.github.io</text>
+</svg>
