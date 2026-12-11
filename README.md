@@ -13,7 +13,7 @@
   <tr>
     <td width="50%" valign="top">
       <strong>⚡ 고부하 배치 · 가용성 · 안정성</strong><br/>
-      WAS 계층 병렬 배치·쿼리/캐시 최적화(<b>2h → 10m</b>), 오류 격리·부분 재실행, MES 동시성 병목 해소 및 다중 노드 DevOps 고도화
+      WAS 계층 병렬 배치·쿼리/캐시 최적화(<b>2시간 → 10분</b>), 오류 격리·부분 재실행, MES 동시성 병목 해소 및 다중 노드 DevOps 고도화
     </td>
     <td width="50%" valign="top">
       <strong>🏛️ 복잡 정책 · 정산 · 회계·세무</strong><br/>
