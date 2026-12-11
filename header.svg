@@ -29,7 +29,7 @@
 
   <!-- Eyebrow -->
   <circle cx="58" cy="40" r="3.5" fill="#38BDF8"/>
-  <text x="70" y="44" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">SERVER &amp; PLATFORM DEVELOPER · POSCO DX</text>
+  <text x="70" y="44" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">SERVER &amp; PLATFORM DEVELOPER</text>
 
   <!-- Main Name -->
   <text x="52" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Jaeuk Choi</text>
@@ -39,7 +39,7 @@
   <text x="52" y="122" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Java / Spring · Settlement · Accounting &amp; Tax · Integrated MCP/API · AX Platform</text>
 
   <!-- Right CTA Pill -->
-  <rect x="596" y="58" width="208" height="52" rx="10" fill="url(#cta)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="618" y="81" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Portfolio &amp; Projects ↗</text>
-  <text x="618" y="99" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">jaeuk2274.github.io</text>
+  <rect x="616" y="58" width="188" height="52" rx="10" fill="url(#cta)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="710" y="81" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Resume ↗</text>
+  <text x="710" y="99" text-anchor="middle" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">jaeuk2274.github.io</text>
 </svg>

@@ -6,9 +6,6 @@
 
 <br/>
 
-> 포스코DX에서 **Java·Spring** 기반으로 급여·정산·회계·세무·제조 등 10여 개 핵심 엔터프라이즈 시스템을 설계·운영해 왔습니다.  
-> 현장의 구조적 병목과 장애 원인을 직접 규명해 수치로 검증되는 개선을 만듭니다.
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -31,18 +28,3 @@
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <br/>
-  <a href="https://jaeuk2274.github.io" target="_blank">
-    <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,mysql,docker,kubernetes,gitlab,linux,react&perline=11" alt="Tech Stack" height="38" />
-  </a>
-  <br/><br/>
-  <a href="https://jaeuk2274.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-jaeuk2274.github.io-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:jaeuk2274@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jaeuk2274%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
