@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="168" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="840" y2="132" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1220"/>
       <stop offset="55%" stop-color="#111827"/>
       <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <radialGradient id="glow" cx="85%" cy="15%" r="60%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+    <radialGradient id="glow" cx="85%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.30"/>
       <stop offset="60%" stop-color="#2563EB" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="cta" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="0%" stop-color="#3B82F6"/>
       <stop offset="100%" stop-color="#1D4ED8"/>
     </linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -19,27 +19,33 @@
     </pattern>
   </defs>
 
-  <rect width="840" height="168" rx="14" fill="url(#bg)"/>
-  <rect width="840" height="168" rx="14" fill="url(#grid)"/>
-  <rect width="840" height="168" rx="14" fill="url(#glow)"/>
-  <rect x="0.75" y="0.75" width="838.5" height="166.5" rx="13.25" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect width="840" height="132" rx="14" fill="url(#bg)"/>
+  <rect width="840" height="132" rx="14" fill="url(#grid)"/>
+  <rect width="840" height="132" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="838.5" height="130.5" rx="13.25" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
 
   <!-- Subtle accent bar -->
-  <rect x="34" y="32" width="3" height="104" rx="1.5" fill="#3B82F6"/>
+  <rect x="34" y="28" width="3" height="76" rx="1.5" fill="#3B82F6"/>
 
   <!-- Eyebrow -->
   <circle cx="58" cy="40" r="3.5" fill="#38BDF8"/>
   <text x="70" y="44" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">SERVER &amp; PLATFORM DEVELOPER</text>
 
   <!-- Main Name -->
-  <text x="52" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">Jaeuk Choi</text>
-  <text x="234" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500">최재욱</text>
+  <text x="52" y="92" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Jaeuk Choi</text>
+  <text x="246" y="90" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="18" font-weight="500">최재욱</text>
 
-  <!-- Tagline -->
-  <text x="52" y="122" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Java / Spring · Settlement · Accounting &amp; Tax · Integrated MCP/API · AX Platform</text>
+  <!-- Right Clickable CTA Button -->
+  <rect x="556" y="34" width="250" height="64" rx="12" fill="url(#cta)" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
 
-  <!-- Right CTA Pill -->
-  <rect x="616" y="58" width="188" height="52" rx="10" fill="url(#cta)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="710" y="81" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Resume ↗</text>
-  <text x="710" y="99" text-anchor="middle" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">jaeuk2274.github.io</text>
+  <!-- Crisp vector document icon inside button -->
+  <g transform="translate(576, 52)" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" transform="scale(1.15)"/>
+    <polyline points="14 2 14 8 20 8" transform="scale(1.15)"/>
+    <line x1="8" y1="13" x2="16" y2="13" transform="scale(1.15)"/>
+    <line x1="8" y1="17" x2="13" y2="17" transform="scale(1.15)"/>
+  </g>
+
+  <text x="612" y="63" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700">Resume 보러가기 ↗</text>
+  <text x="612" y="83" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Click · jaeuk2274.github.io</text>
 </svg>
