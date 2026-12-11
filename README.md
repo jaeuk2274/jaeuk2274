@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://jaeuk2274.github.io" target="_blank">
-    <img src="header.svg?v=2" alt="Jaeuk Choi — Server & Platform Developer" width="100%" />
+    <img src="banner.svg" alt="Jaeuk Choi — Server & Platform Developer" width="100%" />
   </a>
 </div>
 
