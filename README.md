@@ -24,7 +24,7 @@
     </td>
     <td width="50%" valign="top">
       <strong>🚀 서버 개발 · 신규 플랫폼 구축</strong><br/>
-      Java·Spring 핵심 서버, 상용 재무 플랫폼, 계열사 ERP, <b>통합 MCP/API 서버</b>, 재무 AI 에이전트 및 <b>AX 인사이트 포털</b> 구축
+      Java·Spring 백엔드 서버, 상용 재무 플랫폼, 계열사 ERP, <b>통합 MCP/API 서버</b>, 재무 AI 에이전트 및 <b>AX 인사이트 포털</b> 구축
     </td>
   </tr>
 </table>
