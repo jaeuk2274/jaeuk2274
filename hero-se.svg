@@ -46,6 +46,6 @@
     <line x1="8" y1="17" x2="13" y2="17" transform="scale(1.15)"/>
   </g>
 
-  <text x="612" y="63" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700">Resume 보러가기 ↗</text>
+  <text x="612" y="63" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif" font-size="15" font-weight="700">Profile &amp; Archive ↗</text>
   <text x="612" y="83" fill="#DBEAFE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Click · jaeuk2274.github.io</text>
 </svg>
